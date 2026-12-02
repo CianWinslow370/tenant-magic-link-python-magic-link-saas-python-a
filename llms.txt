@@ -1,0 +1,19 @@
+# tenant-magic-link-python-magic-link-saas-python-a
+
+> A privacy-first Python service for tenant-scoped passwordless sign-in.
+
+## What this repository proves
+
+User outcome: A compact domain service that makes tenant checks and one-time session entry testable.
+Use case: tenant passwordless sign-in
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `auth.session.create`
+
+Infrai capabilities used: auth.user.create, email.send, auth.session.create, auth.session.revoke
+Runnable entry points: see README.md
+Verification sources: `tests/test_magic_link_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
